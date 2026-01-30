@@ -1,0 +1,15 @@
+.nav-link {
+  color: white;
+  margin: 0 10px;
+  position: relative;
+}
+
+.nav-link.active {
+  color:rgb(210, 39, 96) !important;
+  font-weight: bold;
+  border-bottom: 3px solid rgb(210, 39, 96);
+}
+.navbar-nav {
+  text-align: center;
+}
+

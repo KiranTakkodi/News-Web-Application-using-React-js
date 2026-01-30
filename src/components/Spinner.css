@@ -1,0 +1,36 @@
+
+#div1 {
+    height: 100px;
+    width:100px;
+    border: 10px solid black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+}
+
+#div {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 10px dotted rgb(145, 210, 225);
+    animation: myanimation 2s linear infinite;
+    position: absolute;
+    margin: 0;
+}
+
+
+@keyframes myanimation {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
